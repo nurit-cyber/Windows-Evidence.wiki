@@ -1,0 +1,60 @@
+# Intro to Image/Video Forensics
+
+Images and videos provide important evidence to forensic investigations, even beyond just the content of the images themselves. It is important to verify that an image was actually opened beyond just being local on a machine and possibly how many times. 
+
+# Images/Videos Viewed
+
+## Thumbcache
+
+Thumbcache is a Windows artifact that notes the icons and images that appear in the File Explorer. When a user comes across and views the image in File Explorer, the image is noted in the thumbcache artifacts. This also applies to every time an image changes size within File Explorer. 
+
+The image size within File Explorer can be changed by selecting "View" at the top of the application and then selecting what format the files will be listed within File Explorer, as seen below. 
+
+![image](https://user-images.githubusercontent.com/54545478/111915407-7e893180-8a4c-11eb-9322-c3a5f5258986.png)
+
+The images are stored under \User\[username]\AppData\Local\Microsoft\Windows\Explorer under the format of thumbcache_xxx.db, which will be sorted by the size of the images.
+
+Thumbcahce requires a tool to view them, and an open-source, free option would be Eric Kutcher's Thumbcache Viewer. 
+
+To use the tool, select "Open", and then navigate to the thumbcache file desired and select it. 
+
+The thumbcache images will then appear as below. 
+
+![image](https://user-images.githubusercontent.com/54545478/111914307-cc4f6b00-8a47-11eb-8fc3-a5686449631d.png)
+
+This is an example of a hamster image downloaded during the data generation phase. However, some videos also generate thumbcache files. 
+
+![image](https://user-images.githubusercontent.com/54545478/111916192-1ccac680-8a50-11eb-8620-debf6247523c.png)
+
+The above image contains a thumbnail image of a hamster video that was downloaded and played on the local device. 
+
+## Prefetch Files
+
+However, just having one image from one thumbcache file does not necessarily mean that the image was viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. 
+
+Prefetch files are Windows generated files that are created every time a new application is run on the system and updated every time the same application runs again. This file type collects more information than just about the application and its run times. Prefetch files also collect what folders and files that the application accesses. 
+
+In this case, finding the application the user might use to open and view photos and videos will allow one form of proof the the videos and images were actually viewed on the device, and in this case, where they were stored. 
+
+Prefetch files, just like thumbcache, require a special tool to view and analyze the information that the evidence holds. Eric Zimmerman created a command-line based tool PECmd that is being used for this example. 
+
+Enter the following command in the Windows command prompt in the same directory where PECmd is located:
+
+    PECmd.exe -f [prefetch file path]
+
+The following example is used for Windows Photos' prefetch file.
+
+![image](https://user-images.githubusercontent.com/54545478/111916558-e9893700-8a51-11eb-9a9a-8674eeb99819.png)
+
+Above, Microsoft Photos' prefetch file shows that the application ran 6 times on the local machine. The prefetch file for Microsoft Photos also lists what times the application ran on the machine. 
+
+There are a lot files and folders that applications access; however, since PECmd is a command-line based tool, the output can be sorted to find the specific files that are being looked for. In this case, images and videos can be searched for using the following command:
+
+    PECmd.exe -f [prefetch file] | findstr "[file extension]"
+
+In the following example, the command searched the Microsoft Photos' prefetch file for JPG files that were accessed. 
+
+![image](https://user-images.githubusercontent.com/54545478/111917105-906ed280-8a54-11eb-948a-d182c6999aa8.png)
+
+
+
