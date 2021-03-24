@@ -4,7 +4,13 @@ To view the tools used and the data generation process, look at [Windows Testing
 
 For forensic analysis steps and break down, view below:
 
-Image & Video Artifacts
+[Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
+
+- Thumbcache
+- Prefetch Files
+- Recycle Bin
+- Yara
+- Recent Items
 
 USB Device Forensics
 
