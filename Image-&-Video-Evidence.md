@@ -1,10 +1,18 @@
 # Image/Video Forensics Introduction
 
-[Edit to include examples of important information]
+Different types of investigations require focuses on different types of evidence. The focus of this resource will remain to introduce techniques and tools to investigate cases concerning child pornography and human trafficking. 
 
-Images and videos provide important evidence to forensic investigations, even beyond just the content of the images themselves. It is important to verify that an image was actually opened beyond just being local on a machine and possibly how many times. This type of evidence is essential for cases concerning child pornography and human trafficking. 
+Because of this focus, images and videos are incredibly important evidence to tackle in this resource, as they can be the main source of evidence in these cases. 
 
-# Images/Videos Viewed
+# Importance
+
+It is not enough just to find the suspected images and/or videos on the devices; it is important to make sure that the images and videos were accessed and viewed also to secure a strong case. Not only that, illegal content is usually hidden on a device, so relying to just performing a Windows search for illicit content is not enough. 
+
+This resource will break down different types of evidence that can be found along with different ways to access the evidence and what are the implications. 
+
+# Evidence
+
+For investigations, mass amounts of evidence is needed, and always: more evidence the better. The following will break down different types of evidence that can be found on a Windows device. 
 
 ## Thumbcache
 
@@ -30,7 +38,11 @@ This is an example of a hamster image downloaded during the data generation phas
 
 The above image contains a thumbnail image of a hamster video that was downloaded and played on the local device. 
 
-However, just having one image from one thumbcache file does not necessarily mean that the image was intentionally viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. This is because thumbcache information is generated from just looking through the File Explorer, not from actually opening up the image and/or video content. 
+### Analysis
+
+Just having one image from one thumbcache file does not necessarily mean that the image was intentionally viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. This is because thumbcache information is generated from just looking through the File Explorer, not from actually opening up the image and/or video content. 
+
+But, if there is evidence in thumbcache viewer that an image was viewed in different sizes in the File Explorer, it does support the notion that the user was intentionally viewing the image, even if it was not explicitly opened. 
 
 ## Prefetch Files
 
@@ -42,7 +54,7 @@ Prefetch files, just like thumbcache, require a special tool to view and analyze
 
 Enter the following command in the Windows command prompt:
 
-    [Path to PECmd]\PECmd.exe -f [prefetch file path]
+    > [Path to PECmd]\PECmd.exe -f [prefetch file path]
 
 The following example is used for Windows Photos' prefetch file.
 
@@ -52,13 +64,15 @@ Above, Microsoft Photos' prefetch file shows that the application ran 6 times on
 
 There are a lot files and folders that applications access; however, since PECmd is a command-line based tool, the output can be sorted to find the specific files that are being looked for. In this case, images and videos can be searched for using the following command:
 
-    [Path to PECmd]\PECmd.exe -f [prefetch file] | findstr "[file extension]"
+    > [Path to PECmd]\PECmd.exe -f [prefetch file] | findstr "[file extension]"
 
 In the following example, the command searched the Microsoft Photos' prefetch file for JPG files that were accessed. 
 
 ![image](https://user-images.githubusercontent.com/54545478/111917105-906ed280-8a54-11eb-948a-d182c6999aa8.png)
 
 This can apply to searching for PNG, MP4, and other file types that may have been accessed by other applications. 
+
+### Analysis
 
 From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
 
@@ -76,7 +90,7 @@ To understand and read how the Recycle Bin files are broken down, a tool is also
 
 To read about he files that have been recycled, enter the following command. 
 
-    [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]"
+    > [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]"
 
 The _-d_ switch means that the program will go through the entire directory (hence the 'd'), which will output all of the recycled items in that directory. 
 
@@ -86,7 +100,7 @@ As shown above, the program RBCmd breaks down the $I file from the files found i
 
 Now, sometimes there are a lot of files in the Recycle Bin, which can be a lot of information to parse through. For that, it is possible to output the directory into a desired file format, such as CSV. 
 
-    [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]" --csv "[Path to output file desired]"
+    > [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]" --csv "[Path to output file desired]"
 
 ![image](https://user-images.githubusercontent.com/54545478/112381495-07a89e80-8cc1-11eb-8388-0ac9624ed314.png)
 
@@ -94,3 +108,12 @@ This output will show something similar to below: a standard CSV format that con
 
 ![image](https://user-images.githubusercontent.com/54545478/112382098-cfee2680-8cc1-11eb-8c8a-5c210d803c97.png)
 
+### Analysis
+
+There is little proof from $Recycle.Bin files that support the notion that a file, image, or video was viewed and accessed. However, these files do prove that the recycled contents once existed on the system. 
+
+## YARA
+
+### Analysis
+
+# Implications
