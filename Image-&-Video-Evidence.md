@@ -1,4 +1,6 @@
-# Intro to Image/Video Forensics
+# Image/Video Forensics Introduction
+
+[Edit to include examples of important information]
 
 Images and videos provide important evidence to forensic investigations, even beyond just the content of the images themselves. It is important to verify that an image was actually opened beyond just being local on a machine and possibly how many times. This type of evidence is essential for cases concerning child pornography and human trafficking. 
 
