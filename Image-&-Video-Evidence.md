@@ -54,7 +54,7 @@ Prefetch files, just like thumbcache, require a special tool to view and analyze
 
 Enter the following command in the Windows command prompt:
 
-    > [Path to PECmd]\PECmd.exe -f [prefetch file path]
+    > [PECmd Path]\PECmd.exe -f [prefetch file path]
 
 The following example is used for Windows Photos' prefetch file.
 
@@ -64,7 +64,7 @@ Above, Microsoft Photos' prefetch file shows that the application ran 6 times on
 
 There are a lot files and folders that applications access; however, since PECmd is a command-line based tool, the output can be sorted to find the specific files that are being looked for. In this case, images and videos can be searched for using the following command:
 
-    > [Path to PECmd]\PECmd.exe -f [prefetch file] | findstr "[file extension]"
+    > [PECmd path]\PECmd.exe -f [prefetch file] | findstr "[search term]"
 
 In the following example, the command searched the Microsoft Photos' prefetch file for JPG files that were accessed. 
 
@@ -90,7 +90,7 @@ To understand and read how the Recycle Bin files are broken down, a tool is also
 
 To read about he files that have been recycled, enter the following command. 
 
-    > [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]"
+    > [RBCmd path]\RBCmd.exe -d "[$Recycle.Bin path]"
 
 The _-d_ switch means that the program will go through the entire directory (hence the 'd'), which will output all of the recycled items in that directory. 
 
@@ -100,7 +100,7 @@ As shown above, the program RBCmd breaks down the $I file from the files found i
 
 Now, sometimes there are a lot of files in the Recycle Bin, which can be a lot of information to parse through. For that, it is possible to output the directory into a desired file format, such as CSV. 
 
-    > [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]" --csv "[Path to output file desired]"
+    > [RBCmd path]\RBCmd.exe -d "[Path to $Recycle.Bin]" --csv "[output file path]"
 
 ![image](https://user-images.githubusercontent.com/54545478/112381495-07a89e80-8cc1-11eb-8388-0ac9624ed314.png)
 
