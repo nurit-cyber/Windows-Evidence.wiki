@@ -1,6 +1,6 @@
 # Intro to Image/Video Forensics
 
-Images and videos provide important evidence to forensic investigations, even beyond just the content of the images themselves. It is important to verify that an image was actually opened beyond just being local on a machine and possibly how many times. 
+Images and videos provide important evidence to forensic investigations, even beyond just the content of the images themselves. It is important to verify that an image was actually opened beyond just being local on a machine and possibly how many times. This type of evidence is essential for cases concerning child pornography and human trafficking. 
 
 # Images/Videos Viewed
 
@@ -28,19 +28,19 @@ This is an example of a hamster image downloaded during the data generation phas
 
 The above image contains a thumbnail image of a hamster video that was downloaded and played on the local device. 
 
-## Prefetch Files
+However, just having one image from one thumbcache file does not necessarily mean that the image was intentionally viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. This is because thumbcache information is generated from just looking through the File Explorer, not from actually opening up the image and/or video content. 
 
-However, just having one image from one thumbcache file does not necessarily mean that the image was viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. 
+## Prefetch Files
 
 Prefetch files are Windows generated files that are created every time a new application is run on the system and updated every time the same application runs again. This file type collects more information than just about the application and its run times. Prefetch files also collect what folders and files that the application accesses. 
 
 In this case, finding the application the user might use to open and view photos and videos will allow one form of proof the the videos and images were actually viewed on the device, and in this case, where they were stored. 
 
-Prefetch files, just like thumbcache, require a special tool to view and analyze the information that the evidence holds. Eric Zimmerman created a command-line based tool PECmd that is being used for this example. 
+Prefetch files, just like thumbcache, require a special tool to view and analyze the information that the evidence holds, and these files are located in \Windows\Prefetch. Eric Zimmerman created a command-line based tool PECmd that is being used for this example. 
 
-Enter the following command in the Windows command prompt in the same directory where PECmd is located:
+Enter the following command in the Windows command prompt:
 
-    PECmd.exe -f [prefetch file path]
+    [Path to PECmd]\PECmd.exe -f [prefetch file path]
 
 The following example is used for Windows Photos' prefetch file.
 
@@ -50,11 +50,45 @@ Above, Microsoft Photos' prefetch file shows that the application ran 6 times on
 
 There are a lot files and folders that applications access; however, since PECmd is a command-line based tool, the output can be sorted to find the specific files that are being looked for. In this case, images and videos can be searched for using the following command:
 
-    PECmd.exe -f [prefetch file] | findstr "[file extension]"
+    [Path to PECmd]\PECmd.exe -f [prefetch file] | findstr "[file extension]"
 
 In the following example, the command searched the Microsoft Photos' prefetch file for JPG files that were accessed. 
 
 ![image](https://user-images.githubusercontent.com/54545478/111917105-906ed280-8a54-11eb-948a-d182c6999aa8.png)
 
+This can apply to searching for PNG, MP4, and other file types that may have been accessed by other applications. 
 
+From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
+
+# Recycle Bin
+
+When a file is deleted on a system, it is not actually erased from the computer. Most of the time, the Windows machine just moves the file from the original file path to the Recycle Bin, where it will stay until the Recycle Bin is emptied. 
+
+Files that may have been intended to be deleted can appear in the Recycle Bin can be viewed, even when an image is taken from the suspected device. However, the Recycle Bin breaks the recycled file into 2 separate files. 
+
+$R____: This file starting with $R followed by a random string contains the actual contents of the file that has been recycled. 
+
+$I_____: This file is also followed by a random string, but it will be the same string as the corresponding $R file. Unlike $R file, $I contains the information about the recycled file, such as the filename, original file path, file size, and when the file was deleted. 
+
+To understand and read how the Recycle Bin files are broken down, a tool is also needed. For this project, RBCmd by Eric Zimmerman was used, which works similarly as PECmd.
+
+To read about he files that have been recycled, enter the following command. 
+
+    [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]"
+
+The _-d_ switch means that the program will go through the entire directory (hence the 'd'), which will output all of the recycled items in that directory. 
+
+![image](https://user-images.githubusercontent.com/54545478/112381422-ecd62a00-8cc0-11eb-92c7-f418f3a77726.png)
+
+As shown above, the program RBCmd breaks down the $I file from the files found in the recycle bin as the source file, which then shows the file size, file name & path, and when the file was deleted. In the example above, the file "puppies.jpg" was deleted from C:\Users\User\Downloads on February 7, 2021 at 22:43:26. 
+
+Now, sometimes there are a lot of files in the Recycle Bin, which can be a lot of information to parse through. For that, it is possible to output the directory into a desired file format, such as CSV. 
+
+    [Path to RBCmd]\RBCmd.exe -d "[Path to $Recycle.Bin]" --csv "[Path to output file desired]"
+
+![image](https://user-images.githubusercontent.com/54545478/112381495-07a89e80-8cc1-11eb-8388-0ac9624ed314.png)
+
+This output will show something similar to below: a standard CSV format that contains the desired information that can later be opened in an Excel or Sheets program. 
+
+![image](https://user-images.githubusercontent.com/54545478/112382098-cfee2680-8cc1-11eb-8c8a-5c210d803c97.png)
 
