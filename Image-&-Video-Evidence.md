@@ -76,7 +76,7 @@ This can apply to searching for PNG, MP4, and other file types that may have bee
 
 From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
 
-# Recycle Bin
+## Recycle Bin
 
 When a file is deleted on a system, it is not actually erased from the computer. Most of the time, the Windows machine just moves the file from the original file path to the Recycle Bin, where it will stay until the Recycle Bin is emptied. 
 
