@@ -4,6 +4,14 @@
 
 # Evidence
 
+## Chrome
+
+## Edge/IE
+
+## Firefox
+
+## Tor
+
 # Analysis
 
 # Implications
