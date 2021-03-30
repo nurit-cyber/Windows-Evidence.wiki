@@ -2,22 +2,22 @@
 
 ## Image/Video Forensics
 
-- Thumbcache Viewer by Eric Kutcher
-- PECmd version 1.4.0.0 by Eric Zimmerman
-- RBCmd version 0.5.0.0 by Eric Zimmerman
-- yara v4.0.5-1554-win64 
+- [Thumbcache Viewer by Eric Kutcher](https://thumbcacheviewer.github.io/)
+- [PECmd version 1.4.0.0 by Eric Zimmerman](https://github.com/EricZimmerman/PECmd)
+- [RBCmd version 0.5.0.0 by Eric Zimmerman](https://github.com/EricZimmerman/RBCmd)
+- [yara v4.0.5-1554-win64 by VirusTotal](https://virustotal.github.io/yara/)
 
 ## USB Device Forensics
 
-- USBDeview by Nirsoft
+- [USBDeview v3.01 by Nirsoft](https://www.nirsoft.net/utils/usb_devices_view.html)
 
 ## Web Browser Forensics
 
-- BrowsingHistoryView by Nirsoft
+- [BrowsingHistoryView v2.47 by Nirsoft](https://www.nirsoft.net/utils/browsing_history_view.html)
 
 # Environment
 
-The environment that was used for data generation was a Windows 10 virtual machine downloaded directly from Microsoft's website.
+The environment that was used for data generation was a Windows 10 virtual machine downloaded directly from [Microsoft's website](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/) for VMWare workstation.
 
 > Edition: Windows 10 Enterprise Evaluation  
 > Version: 20H2  
