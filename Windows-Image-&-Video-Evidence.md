@@ -127,9 +127,41 @@ YARA is a really powerful search tool that can scan through an entire system loo
 
 Check out [Using YARA](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara) for more background on how to use YARA on a Windows system.
 
+YARA was very successful with hash searches, as seen below. 
+
+![image](https://user-images.githubusercontent.com/54545478/112994604-6b571f80-9138-11eb-8fb2-048fd813191c.png)
+
+YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
+
+In order to make a rule that searches for file types, more research was required as there is no built in function that easily allows this. 
+
+To have a more reliable search, [file signatures](https://www.garykessler.net/library/file_sigs.html) were chosen to search for file types, such as images or videos. File signatures is a series of hexadecimal bytes that start a file to tell the computer what it is reading. Each file type has its own unique series of bytes that define the file type, which is effective to use during investigations as even if someone renames a file from "suspicious.jpg" to "not-suspicious.exe", the original bytes still match with JPG instead of EXE. 
+
+After copying the file signatures for different file types of images and videos, some tests were needed to find the reliability of these searches. 
+
+![image](https://user-images.githubusercontent.com/54545478/113001338-b5db9a80-913e-11eb-9f21-605359a03d63.png)
+
+Above shows that pointing YARA at a test folder to find a video was successful based on the file signature that was provided. 
+
+![image](https://user-images.githubusercontent.com/54545478/113001385-c3912000-913e-11eb-9388-a4707a744958.png)
+
+After, a rule was added for image searches that also provided to be successful. 
+
+However, searching an entire drive resulted in a lot of results, which during an investigation will result in a lot of false positives. Every image and video that was also created by Microsoft showed up in the results. 
+
 ### Analysis
 
-The images and videos found using YARA were:  
-- []
+All images and videos were found using YARA (with a lot of false positives).
+
+YARA is an excellent tool that searches for matches on the drive or folder that it is pointed to search. YARA is especially excellent to search for specific hashes on a machine to find illegal content that is also previously known, which may be near other unknown content. 
+
+It is also possible to find previously unknown content using file signatures as discussed, but it comes with lots of false positives unless used appropriately.    
+
+#### DISCLAIMER
+Searching with YARA for specific file extensions, especially for images and videos, creates a lot of false positives. Windows itself as a fresh install comes with many images already downloaded to the system that is picked up by YARA. 
+
+![image](https://user-images.githubusercontent.com/54545478/112999376-e4f10c80-913c-11eb-8013-6cf51529b639.png)
+
+It is recommended when using YARA to search for file extensions to point the rule not at the entire disk but specific folders that mainly contains user content. For example, try pointing the YARA rule at the Users\[user]\Downloads or Users\[user]\Desktop folders but not at \Program Files or \Windows. 
 
 # Implications
