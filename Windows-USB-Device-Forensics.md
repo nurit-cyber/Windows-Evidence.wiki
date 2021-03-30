@@ -4,6 +4,18 @@
 
 # Evidence
 
-# Analysis
+## USBDeview
+
+### Analysis
+
+## USBWindowsRegistry.ps1
+
+### Analysis
+
+## setupapi.dev
+
+C:\Windows\INF\setupapi*.dev
+
+### Analysis
 
 # Implications
