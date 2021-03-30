@@ -40,6 +40,9 @@ The above image contains a thumbnail image of a hamster video that was downloade
 
 ### Analysis
 
+The images and videos that were found using Thumbcache Viewer were:  
+- []
+
 Just having one image from one thumbcache file does not necessarily mean that the image was intentionally viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. This is because thumbcache information is generated from just looking through the File Explorer, not from actually opening up the image and/or video content. 
 
 But, if there is evidence in thumbcache viewer that an image was viewed in different sizes in the File Explorer, it does support the notion that the user was intentionally viewing the image, even if it was not explicitly opened. 
@@ -73,6 +76,9 @@ In the following example, the command searched the Microsoft Photos' prefetch fi
 This can apply to searching for PNG, MP4, and other file types that may have been accessed by other applications. 
 
 ### Analysis
+
+The images and videos found using PECmd were:  
+- []
 
 From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
 
@@ -110,10 +116,20 @@ This output will show something similar to below: a standard CSV format that con
 
 ### Analysis
 
+The images and videos found using RBCmd were:  
+- []
+
 There is little proof from $Recycle.Bin files that support the notion that a file, image, or video was viewed and accessed. However, these files do prove that the recycled contents once existed on the system. 
 
 ## YARA
 
+YARA is a really powerful search tool that can scan through an entire system looking for specific hashes, file extensions, and more. This type of scanning system is really useful when given a list of hashes of known illegal content that can then be scanned quickly over different drives or even specific folders. 
+
+Check out [Using YARA](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara) for more background on how to use YARA on a Windows system.
+
 ### Analysis
+
+The images and videos found using YARA were:  
+- []
 
 # Implications
