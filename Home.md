@@ -1,4 +1,4 @@
-This Wiki is designed to assist law enforcement and government agents to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. 
+This Wiki is designed to assist law enforcement and government agencies to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. 
 
 To view the the data generation process to create the artifacts discussed in this Wiki, look at [Windows Data Generation](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Data-Generation).
 
