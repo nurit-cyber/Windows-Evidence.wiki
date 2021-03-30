@@ -1,6 +1,8 @@
 This Wiki is designed to assist law enforcement and government agents to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. 
 
-To view the tools used and the data generation process, look at [Windows Testing](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Testing). 
+To view the the data generation process to create the artifacts discussed in this Wiki, look at [Windows Data Generation](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Data-Generation).
+
+To view the environment and tools used, look at [Windows Environment](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Environment)
 
 For forensic analysis steps and break down, view below:
 
