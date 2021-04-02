@@ -129,7 +129,7 @@ Check out [Using YARA](https://github.com/nurit-cyber/Windows-Evidence/wiki/Wind
 
 YARA was very successful with hash searches, as seen below. 
 
-![image](https://user-images.githubusercontent.com/54545478/112994604-6b571f80-9138-11eb-8fb2-048fd813191c.png)
+![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
 YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
 
