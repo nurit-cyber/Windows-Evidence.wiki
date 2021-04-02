@@ -43,6 +43,8 @@ The above image contains a thumbnail image of a hamster video that was downloade
 The images and videos that were found using Thumbcache Viewer were:  
 - []
 
+![image](https://user-images.githubusercontent.com/54545478/113459981-34f1fc80-93e5-11eb-9db8-6f7f58c436bb.png)
+
 Just having one image from one thumbcache file does not necessarily mean that the image was intentionally viewed. Instead, it is possible that the thumbcache data was generated because the user was just browsing through the folder looking for something else, not explicitly looking for that image, whether it be illicit or not. This is because thumbcache information is generated from just looking through the File Explorer, not from actually opening up the image and/or video content. 
 
 But, if there is evidence in thumbcache viewer that an image was viewed in different sizes in the File Explorer, it does support the notion that the user was intentionally viewing the image, even if it was not explicitly opened. 
@@ -77,8 +79,25 @@ This can apply to searching for PNG, MP4, and other file types that may have bee
 
 ### Analysis
 
-The images and videos found using PECmd were:  
-- []
+The images found using PECmd were:  
+- SAVANNAHCAT2.JPG
+- SAVANNAHCAT.JPG
+- STRAWBERRYFINCH2.JPG
+- STRAWBERRYFINCH.JPG
+- HAMSTERS2.JPG
+- HAMSTERS.JPG
+
+The found images were found below:
+
+![image](https://user-images.githubusercontent.com/54545478/111917105-906ed280-8a54-11eb-948a-d182c6999aa8.png)
+
+The videos found using PECmd were:
+- 
+-
+
+
+
+The reason why not all of the images and videos that were downloaded are found in the prefetch files is because not all of the images or videos were opened using an application. Some of the images were just downloaded and not accessed in any way. 
 
 From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
 
@@ -127,11 +146,19 @@ YARA is a really powerful search tool that can scan through an entire system loo
 
 Check out [Using YARA](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara) for more background on how to use YARA on a Windows system.
 
-YARA was very successful with hash searches, as seen below. 
+YARA was very successful with hash searches after running the following command:
+
+    > [Path to YARA]\yara.exe [Path to YARA rule]\[rule] -r [Target]
+
+An example is seen below. 
 
 ![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
+> The errors shown below the executed command in the image above is because those files/programs are currently running on the system. Because they are currently running, they cannot be accessed, hashed, and/or read by YARA. 
+
 YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
+
+
 
 In order to make a rule that searches for file types, more research was required as there is no built in function that easily allows this. 
 
