@@ -189,6 +189,18 @@ Searching with YARA for specific file extensions, especially for images and vide
 
 ![image](https://user-images.githubusercontent.com/54545478/112999376-e4f10c80-913c-11eb-8013-6cf51529b639.png)
 
-It is recommended when using YARA to search for file extensions to point the rule not at the entire disk but specific folders that mainly contains user content. For example, try pointing the YARA rule at the Users\\[user]\Downloads or Users\\[user]\Desktop folders but not at \Program Files or \Windows. 
+It is recommended when using YARA to search for file extensions to point the rule not at the entire disk but specific folders that mainly contains user content. 
+
+For example, try pointing the YARA rule at the following:
+- Users\\[user]\Downloads 
+- Users\\[user]\Desktop folders 
+- Users\\[user]\AppData\Local
+- Users\\[user]\AppData\Roaming
+- temp
+
+Try not pointing the YARA rule at the following (will result in A LOT of non-malicious and unwanted results):
+- Program Files 
+- Program Files (x86)
+- Windows 
 
 # Implications
