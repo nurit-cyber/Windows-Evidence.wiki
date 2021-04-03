@@ -154,8 +154,7 @@ An example is seen below.
 
 ![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
-> -r: recursive search through the target  
-> The errors shown below the executed command in the image above is because those files/programs are currently running on the system. Because they are currently running, they cannot be accessed, hashed, and/or read by YARA. 
+> "> output.txt" sends the output of the command to output.txt for later viewing  
 
 YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
 
