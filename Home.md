@@ -24,4 +24,8 @@ To view the the data generation process to create the artifacts discussed in thi
 - [USB Windows Registry Script](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#usbwindowsregistryps1)
 - [setupapi.dev](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#setupapidev)
 
-## Web Browser History Forensics
+## [Web Browser History Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Web-Browser-History-Forensics)
+- [Chrome](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Web-Browser-History-Forensics#chrome)
+- [Edge/IE](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Web-Browser-History-Forensics#edgeie)
+- [Firefox](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Web-Browser-History-Forensics#firefox)
+- [Tor](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Web-Browser-History-Forensics#tor)
