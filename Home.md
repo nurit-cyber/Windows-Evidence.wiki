@@ -8,8 +8,6 @@ To view the environment and tools used, look at [Windows Environment](https://gi
 
 To view the the data generation process to create the artifacts discussed in this Wiki, look at [Windows Data Generation](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Data-Generation).
 
-For forensic analysis steps and break down, view below:
-
 # Evidence
 
 ## [Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
