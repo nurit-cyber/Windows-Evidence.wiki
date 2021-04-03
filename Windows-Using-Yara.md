@@ -54,12 +54,12 @@ In order to run the YARA rule, enter the following command in Command Prompt or 
 
     > [YARA Executable File Path]\yara.exe -r [YARA Rule File Path]\[YARA Rule] [Directory to Search]
 
-> -r: rule to be read
+> -r: recursive search through target
 
 For example:
 
     > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\
 
-This command searched the entire C:\ directory using rule2.yar.
+This command searched the entire C:\ directory recursively using rule2.yar.
 
 To view more information, check [here](https://yara.readthedocs.io/en/v3.4.0/commandline.html). 
