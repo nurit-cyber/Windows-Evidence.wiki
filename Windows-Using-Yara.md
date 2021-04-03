@@ -63,3 +63,9 @@ For example:
 This command searched the entire C:\ directory recursively using rule2.yar.
 
 To view more information, check [here](https://yara.readthedocs.io/en/v3.4.0/commandline.html). 
+
+# YARA Errors
+
+![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
+
+"error scanning [file]: could not open file" is shown because those files/programs are currently running on the system. Because they are currently running, they cannot be accessed, hashed, and/or read by YARA.
