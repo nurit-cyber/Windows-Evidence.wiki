@@ -91,15 +91,13 @@ The found images were found below:
 
 ![image](https://user-images.githubusercontent.com/54545478/111917105-906ed280-8a54-11eb-948a-d182c6999aa8.png)
 
-The videos found using PECmd were:
-- 
--
-
-
-
-The reason why not all of the images and videos that were downloaded are found in the prefetch files is because not all of the images or videos were opened using an application. Some of the images were just downloaded and not accessed in any way. 
+The reason why not all of the images that were downloaded are found in the prefetch files is because not all of the images were opened using an application. Some of the images were just downloaded and not accessed in any way. 
 
 From this, it can be certain that these images were opened and viewed, as they were images that were opened by Microsoft photos. This means that the user on the system intentionally opened these photos. 
+
+#### DISCLAIMER
+
+The default Windows video viewer, Movies & TV, does not generate a prefetch file. Currently, it is not sure why Movies & TV does not generate a prefetch file. 
 
 ## Recycle Bin
 
@@ -136,7 +134,7 @@ This output will show something similar to below: a standard CSV format that con
 ### Analysis
 
 The images and videos found using RBCmd were:  
-- []
+- puppies.jpg
 
 There is little proof from $Recycle.Bin files that support the notion that a file, image, or video was viewed and accessed. However, these files do prove that the recycled contents once existed on the system. 
 
