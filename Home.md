@@ -1,12 +1,18 @@
+# Introduction
+
 This Wiki is designed to assist law enforcement and government agencies to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. 
+
+# Background
+
+To view the environment and tools used, look at [Windows Environment](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Environment).
 
 To view the the data generation process to create the artifacts discussed in this Wiki, look at [Windows Data Generation](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Data-Generation).
 
-To view the environment and tools used, look at [Windows Environment](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Environment)
-
 For forensic analysis steps and break down, view below:
 
-[Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
+# Evidence
+
+## [Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
 
 - [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#thumbcache)
 - [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#prefetch-files)
@@ -15,9 +21,9 @@ For forensic analysis steps and break down, view below:
 - [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#yara)  
 > Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara)  
 
-[USB Device Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics)
+## [USB Device Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics)
 - [USBDeview](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#usbdeview)
 - [USB Windows Registry Script](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#usbwindowsregistryps1)
 - [setupapi.dev](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#setupapidev)
 
-Web Browser History Forensics
+## Web Browser History Forensics
