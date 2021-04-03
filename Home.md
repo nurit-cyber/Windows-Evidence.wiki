@@ -11,7 +11,9 @@ For forensic analysis steps and break down, view below:
 - [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#thumbcache)
 - [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#prefetch-files)
 - [Recycle Bin](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#recycle-bin)
-- [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#yara) (Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara))
+- [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#yara)  
+> (Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara))  
+
 - Recent Items
 
 [USB Device Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics)
