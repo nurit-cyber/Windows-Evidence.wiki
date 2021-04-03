@@ -107,7 +107,7 @@ Files that may have been intended to be deleted can appear in the Recycle Bin ca
 
 $R____: This file starting with $R followed by a random string contains the actual contents of the file that has been recycled. 
 
-$I_____: This file is also followed by a random string, but it will be the same string as the corresponding $R file. Unlike $R file, $I contains the information about the recycled file, such as the filename, original file path, file size, and when the file was deleted. 
+$I____: This file is also followed by a random string, but it will be the same string as the corresponding $R file. Unlike $R file, $I contains the information about the recycled file, such as the filename, original file path, file size, and when the file was deleted. 
 
 To understand and read how the Recycle Bin files are broken down, a tool is also needed. For this project, RBCmd by Eric Zimmerman was used, which works similarly as PECmd.
 
@@ -136,6 +136,8 @@ This output will show something similar to below: a standard CSV format that con
 The images and videos found using RBCmd were:  
 - puppies.jpg
 
+The reason why all of the images and videos were found using the Recycle Bin artifacts is because not all of the files were recycled. Only the files that have been moved to the Recycle Bin will be found using this artifact. 
+
 There is little proof from $Recycle.Bin files that support the notion that a file, image, or video was viewed and accessed. However, these files do prove that the recycled contents once existed on the system. 
 
 ## YARA
@@ -152,6 +154,7 @@ An example is seen below.
 
 ![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
+> -r: recursive search through the target  
 > The errors shown below the executed command in the image above is because those files/programs are currently running on the system. Because they are currently running, they cannot be accessed, hashed, and/or read by YARA. 
 
 YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
