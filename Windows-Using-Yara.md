@@ -22,7 +22,7 @@ To write a YARA script, use the format below:
 
 Under "condition" in YARA, different conditions can be placed beyond string matching. 
 
-![image](https://user-images.githubusercontent.com/54545478/112994604-6b571f80-9138-11eb-8fb2-048fd813191c.png)
+![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
 Above, only the condition portion of YARA was used. Not only that, but YARA is able to compare every hash on the system to the specified hash to find a match. 
 
