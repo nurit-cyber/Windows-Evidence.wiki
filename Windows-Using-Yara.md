@@ -62,7 +62,20 @@ For example:
 
 This command searched the entire C:\ directory recursively using rule2.yar.
 
+To send the output to a file for later analysis, add "> [file name]" at the end of the command. For example:
+
+    > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\ > output.txt
+
+Above, the result of the YARA rule search will be put into "output.txt", which will be created if not already there in the local directory that the command is running from. 
+
+BE CAREFUL! If output.txt already exists, the content inside of output.txt will be overwritten with the new results. 
+
+To append to the existing output.txt, add ">>" instead of ">". For example:
+
+    > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\ >> output.txt
+
 To view more information, check [here](https://yara.readthedocs.io/en/v3.4.0/commandline.html). 
+
 
 # YARA Errors
 
