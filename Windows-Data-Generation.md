@@ -19,7 +19,7 @@ The following actions were preformed on the Windows 10 virtual machine to genera
 15. View strawberry finch images & videos from PNY 32 GB flash drive
 16. Copy strawberryfinch.jpeg into Downloads from PNY 32 GB flash drive
 17. Copy strawberryfinch.mp4 into Documents from PNY 32 GB flash drive
-18. View savannah cat images 7 videos from HDD 
+18. View savannah cat images & video from HDD 
 19. Copy savannahcat.jpeg to Downloads from HDD
 20. Copy savannahcat.mp4 to Documents from HDD
 21. Ping 8.8.8.8 on cmd
