@@ -10,13 +10,13 @@ To view the the data generation process to create the artifacts discussed in thi
 
 # Evidence
 
-## [Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
+## [Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence)
 
-- [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#thumbcache) 
-- [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#prefetch-files)
-- [Recycle Bin](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#recycle-bin)  
+- [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#thumbcache) 
+- [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#prefetch-files)
+- [Recycle Bin](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#recycle-bin)  
 - Recent Items
-- [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#yara)  
+- [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#yara)  
 > Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara)  
 
 ## [USB Device Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics)
