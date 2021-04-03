@@ -14,6 +14,9 @@ For forensic analysis steps and break down, view below:
 - [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#yara) (Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara))
 - Recent Items
 
-USB Device Forensics
+[USB Device Forensics](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics)
+- [USBDeview](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#usbdeview)
+- [USB Windows Registry Script](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#usbwindowsregistryps1)
+- [setupapi.dev](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-USB-Device-Forensics#setupapidev)
 
 Web Browser History Forensics
