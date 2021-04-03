@@ -52,9 +52,9 @@ There are also other useful YARA rules listed in the Code section of this reposi
 
 In order to run the YARA rule, enter the following command in Command Prompt or Powershell. 
 
-    > [YARA Executable File Path]\yara.exe -r [YARA Rule File Path]\[YARA Rule] [Directory to Search]
+    > [YARA Executable File Path]\yara.exe -r [YARA Rule File Path]\[YARA Rule] [Target Directory to Search]
 
-> -r: recursive search through target
+> -r: recursive search through target directory
 
 For example:
 
