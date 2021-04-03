@@ -12,7 +12,7 @@ To view the the data generation process to create the artifacts discussed in thi
 
 ## [Image & Video Artifacts](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence)
 
-- [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#thumbcache)
+- [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#thumbcache) 
 - [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#prefetch-files)
 - [Recycle Bin](https://github.com/nurit-cyber/Windows-Evidence/wiki/Image-&-Video-Evidence#recycle-bin)  
 - Recent Items
