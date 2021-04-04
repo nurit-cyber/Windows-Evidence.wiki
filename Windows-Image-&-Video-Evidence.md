@@ -194,6 +194,8 @@ These are all of the drives with friendly names and all of the drives that conta
 
 ### Analysis
 
+[]
+
 ## YARA
 
 YARA is a really powerful search tool that can scan through an entire system looking for specific hashes, file extensions, and more. This type of scanning system is really useful when given a list of hashes of known illegal content that can then be scanned quickly over different drives or even specific folders. 
