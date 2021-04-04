@@ -15,7 +15,7 @@ To view the the data generation process to create the artifacts discussed in thi
 - [Thumbcache](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#thumbcache) 
 - [Prefetch Files](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#prefetch-files)
 - [Recycle Bin](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#recycle-bin)  
-- Recent Items
+- [Recent Items](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#recent-items)
 - [Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Image-&-Video-Evidence#yara)  
 > Also check out [Using Yara](https://github.com/nurit-cyber/Windows-Evidence/wiki/Windows-Using-Yara)  
 
