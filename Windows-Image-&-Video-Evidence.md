@@ -22,7 +22,7 @@ The image size within File Explorer can be changed by selecting "View" at the to
 
 ![image](https://user-images.githubusercontent.com/54545478/111915407-7e893180-8a4c-11eb-9322-c3a5f5258986.png)
 
-The images are stored under \User\[username]\AppData\Local\Microsoft\Windows\Explorer under the format of thumbcache_xxx.db, which will be sorted by the size of the images.
+The images are stored under `\User\[username]\AppData\Local\Microsoft\Windows\Explorer` under the format of thumbcache_xxx.db, which will be sorted by the size of the images.
 
 Thumbcahce requires a tool to view them, and an open-source, free option would be Eric Kutcher's Thumbcache Viewer. 
 
@@ -42,18 +42,49 @@ The above image contains a thumbnail image of a hamster video that was downloade
 
 The images that were found using Thumbcache Viewer were:  
 - hamster.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498418-c8f1c000-94da-11eb-8d36-c58a9fb5b949.png)
+
 - strawberryfinch.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498437-eb83d900-94da-11eb-9f1b-f5e8517f6cec.png)
+
 - strawberryfinch2.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498449-fb032200-94da-11eb-8d8d-009840a480bc.png)
+
 - savannahcat.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498456-08201100-94db-11eb-8d0d-80bb7d59eae0.png)
+
 - savannahcat2.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498468-2128c200-94db-11eb-9fa8-49ed50a083ef.png)
+
 - kittens.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498475-31d93800-94db-11eb-9e7f-d6e9fd37d1e5.png)
+
 - kittens2.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498482-3c93cd00-94db-11eb-95c2-6b6b4e815eae.png)
+
 - turtles.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498488-49182580-94db-11eb-81bc-f6d314b3fe13.png)
+
 - turtles2.jpg
+
+![image](https://user-images.githubusercontent.com/54545478/113498493-53d2ba80-94db-11eb-8651-b1588dd9efc6.png)
 
 The videos that were found using Thumbcache Viewer were:
 - strawberryfinch.mp4
+
+![image](https://user-images.githubusercontent.com/54545478/113498405-a6f83d80-94da-11eb-9364-ea8369913353.png)
+
 - hamsters.mp4
+
+![image](https://user-images.githubusercontent.com/54545478/113498410-b6778680-94da-11eb-9a89-5b01d70d4f3a.png)
 
 The reason why not all videos and images are found in thumbcache is because not all of the images were viewed in the File Explorer after they were downloaded. There is also a struggle in viewing images and videos in thumbcache viewer is that the original names are not how thumbcache is stored, and videos only contain the thumbnail of the video saved.
 
@@ -69,7 +100,7 @@ Prefetch files are Windows generated files that are created every time a new app
 
 In this case, finding the application the user might use to open and view photos and videos will allow one form of proof the the videos and images were actually viewed on the device, and in this case, where they were stored. 
 
-Prefetch files, just like thumbcache, require a special tool to view and analyze the information that the evidence holds, and these files are located in \Windows\Prefetch. Eric Zimmerman created a command-line based tool PECmd that is being used for this example. 
+Prefetch files, just like thumbcache, require a special tool to view and analyze the information that the evidence holds, and these files are located in `\Windows\Prefetch`. Eric Zimmerman created a command-line based tool PECmd that is being used for this example. 
 
 Enter the following command in the Windows command prompt:
 
@@ -121,7 +152,7 @@ Files that may have been intended to be deleted can appear in the Recycle Bin ca
 
 $R____: This file starting with $R followed by a random string contains the actual contents of the file that has been recycled. 
 
-$I____: This file is also followed by a random string, but it will be the same string as the corresponding $R file. Unlike $R file, $I contains the information about the recycled file, such as the filename, original file path, file size, and when the file was deleted. 
+$I_____: This file is also followed by a random string, but it will be the same string as the corresponding $R file. Unlike $R file, $I contains the information about the recycled file, such as the filename, original file path, file size, and when the file was deleted. 
 
 To understand and read how the Recycle Bin files are broken down, a tool is also needed. For this project, RBCmd by Eric Zimmerman was used, which works similarly as PECmd.
 
@@ -165,7 +196,7 @@ Jumplists are a type of evidence that contain the most recent or most frequent f
 This type of artifact is incredibly useful to gain insight in the user's habits on the system. However, the data generation performed on the test machines did not generate jumplist files. 
 
 However, there is a folder that was found titled "Recent Items". This folder contains files/items that were recently accessed by the user on the system, which provides similar information as jumplists. "Recent Items" is found in the following location:
-- Users\[user]\AppData\Roaming\Microsoft\Windows\Recent Items 
+- `Users\[user]\AppData\Roaming\Microsoft\Windows\Recent Items` 
 
 ![image](https://user-images.githubusercontent.com/54545478/113494195-21fa2d80-94b4-11eb-842b-63e014be4bfb.png)
 
