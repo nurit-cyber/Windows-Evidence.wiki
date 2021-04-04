@@ -246,6 +246,12 @@ The videos found using Recent Items were:
 - savannahcat.mp4
 - strawberryfinch.mp4
 
+The reason why not all images and videos did not appear in Recent Items is because not all of the images and videos are deemed by Windows to have been "recently accessed". 
+
+These files that are shown in the folder are by no means a complete view into the content in the Windows machine; however, it does provide evidence that the files that do exist in this folder have been recently viewed by the user. 
+
+This folder in conjunction with other evidence, such as prefetch files, can solidify the notion that these files were intentionally viewed and accessed by the user, and the user has accessed these files recently in terms of using the device. 
+
 ## YARA
 
 YARA is a really powerful search tool that can scan through an entire system looking for specific hashes, file extensions, and more. This type of scanning system is really useful when given a list of hashes of known illegal content that can then be scanned quickly over different drives or even specific folders. 
@@ -264,7 +270,7 @@ An example is seen below.
 
 YARA successfully found the specified file, but YARA does take a long time to search through an entire drive. However, it is believed to be worth it, as many hashes can be searched for at once, and YARA can always run in the background while other queries are being pursued on a device. 
 
-
+![image](https://user-images.githubusercontent.com/54545478/113520722-334e4300-9563-11eb-9d22-a05d77bab837.png)
 
 In order to make a rule that searches for file types, more research was required as there is no built in function that easily allows this. 
 
