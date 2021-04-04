@@ -244,3 +244,7 @@ Try not pointing the YARA rule at the following (will result in A LOT of non-mal
 - Windows 
 
 # Implications
+
+Some illegal content is illegal regardless whether the image or video has been viewed or not, as the possession of the content is illegal in itself. However, this is not always the case with images and videos. Proof that the files have been viewed through thumbcache images to prove that it was viewed in File Explorer or from prefetch files in an image viewing program is essential to make sure that there is evidence that the images were actually accessed. 
+
+To find images and videos on a system can be greatly assisted with YARA, especially when there are hashes of a specific file that is being looked for. Thumbache and YARA can both prove that illicit images and videos have existed on the system, and RBCmd can assist viewing and finding deleted images that have once existed on the system. 
