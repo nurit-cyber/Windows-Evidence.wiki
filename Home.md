@@ -1,6 +1,6 @@
 # Introduction
 
-This Wiki is designed to assist law enforcement and government agencies to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. 
+This Wiki is designed to assist law enforcement and government agencies to gain the tools required for basic Windows forensic analysis geared towards child pornography and human trafficking cases. This resource is for law enforcement agents to help walk them through understanding Windows artifacts on a system and how these artifacts can be used in investigations. The goal is also to walk them through how to obtain and analyze these artifacts in a way that provides evidence for a case.
 
 # Background
 
