@@ -225,7 +225,26 @@ These are all of the drives with friendly names and all of the drives that conta
 
 ### Analysis
 
-[]
+The images found using Recent Items were: 
+- hamsters.jpg
+- hamsters2.jpg
+- kittens.jpg
+- kittens2.jpg
+- puppies.jfif
+- puppies2.jpg
+- savannahcat.jpg
+- savannahcat2.jpg
+- strawberryfinch.jpg
+- strawberryfinch2.jpg
+- turtles.jpg
+- turtles2.jpg
+
+The videos found using Recent Items were:
+- hamsters.mp4
+- kittens.mp4
+- puppies.mp4
+- savannahcat.mp4
+- strawberryfinch.mp4
 
 ## YARA
 
