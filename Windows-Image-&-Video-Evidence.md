@@ -40,8 +40,22 @@ The above image contains a thumbnail image of a hamster video that was downloade
 
 ### Analysis
 
-The images and videos that were found using Thumbcache Viewer were:  
-- []
+The images that were found using Thumbcache Viewer were:  
+- hamster.jpg
+- strawberryfinch.jpg
+- strawberryfinch2.jpg
+- savannahcat.jpg
+- savannahcat2.jpg
+- kittens.jpg
+- kittens2.jpg
+- turtles.jpg
+- turtles2.jpg
+
+The videos that were found using Thumbcache Viewer were:
+- strawberryfinch.mp4
+- hamsters.mp4
+
+The reason why not all videos and images are found in thumbcache is because not all of the images were viewed in the File Explorer after they were downloaded. There is also a struggle in viewing images and videos in thumbcache viewer is that the original names are not how thumbcache is stored, and videos only contain the thumbnail of the video saved.
 
 ![image](https://user-images.githubusercontent.com/54545478/113459981-34f1fc80-93e5-11eb-9db8-6f7f58c436bb.png)
 
