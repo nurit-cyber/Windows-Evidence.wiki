@@ -24,7 +24,7 @@ The image size within File Explorer can be changed by selecting "View" at the to
 
 The images are stored under `\User\[username]\AppData\Local\Microsoft\Windows\Explorer` under the format of thumbcache_xxx.db, which will be sorted by the size of the images.
 
-Thumbcahce requires a tool to view them, and an open-source, free option would be Eric Kutcher's Thumbcache Viewer. 
+Thumbcache requires a tool to view them, and an open-source, free option would be Eric Kutcher's Thumbcache Viewer. 
 
 To use the tool, select "Open", and then navigate to the thumbcache file desired and select it. 
 
