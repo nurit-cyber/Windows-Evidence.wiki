@@ -140,6 +140,46 @@ The reason why all of the images and videos were found using the Recycle Bin art
 
 There is little proof from $Recycle.Bin files that support the notion that a file, image, or video was viewed and accessed. However, these files do prove that the recycled contents once existed on the system. 
 
+## Recent Items
+
+Based on the data generation performed on the device, no jumplists were created.
+
+Jumplists are a type of evidence that contain the most recent or most frequent file accessed by an application. For example, when right clicking on a web browser, there may be entries that list the most common or the most frequent searches for that web browser. On File Explorer, these entries might be the most common folders/files visited or pinned entries.
+
+![image](https://user-images.githubusercontent.com/54545478/113494108-6e913900-94b3-11eb-8ddf-643c03f8bee1.png)
+
+This type of artifact is incredibly useful to gain insight in the user's habits on the system. However, the data generation performed on the test machines did not generate jumplist files. 
+
+However, there is a folder that was found titled "Recent Items". This folder contains files/items that were recently accessed by the user on the system, which provides similar information as jumplists. "Recent Items" is found in the following location:
+- Users\[user]\AppData\Roaming\Microsoft\Windows\Recent Items 
+
+![image](https://user-images.githubusercontent.com/54545478/113494195-21fa2d80-94b4-11eb-842b-63e014be4bfb.png)
+
+"Recent Items" contains shortcuts to all of the files that have been recently accessed. While they may not have an actual copy of the files that can be viewed, they still provide information about each of them when right clicking the file and selecting their "Properties". 
+
+![image](https://user-images.githubusercontent.com/54545478/113494260-b2d10900-94b4-11eb-8ef0-322b2504ecc6.png)
+
+This information includes the original file path of the recent item, file name, and file size. These files also remain in the folder even if they have been permanently deleted (e.g. kittens2.jpg), moved to the Recycle Bin (e.g. puppies.jpg), or the image has been removed from the machine because the external drive it was on has been removed (e.g. strawberryfinch2.jpg).
+
+![image](https://user-images.githubusercontent.com/54545478/113494231-7bfaf300-94b4-11eb-9fad-44f125b8941a.png)
+
+However, files that have been deleted or moved to the Recycle Bin (or moved since accessed) do not contain all of the information nor can they be directed to a copy to view the file (obviously). 
+
+![image](https://user-images.githubusercontent.com/54545478/113494469-6be41300-94b6-11eb-88a8-6adcc6331293.png)
+
+Recent Items also contains external drives that were accessed on the local machine. 
+
+![image](https://user-images.githubusercontent.com/54545478/113494545-3ab81280-94b7-11eb-80f9-fe18a3b059e7.png)
+
+As shown above, drive letters and the device nicknames are shown in Recent Items:
+- Canada - F:
+- HDD Test - F:
+- SD Testing - F:
+
+These are all of the drives with friendly names and all of the drives that contained information on them of images and videos of different animals.
+
+### Analysis
+
 ## YARA
 
 YARA is a really powerful search tool that can scan through an entire system looking for specific hashes, file extensions, and more. This type of scanning system is really useful when given a list of hashes of known illegal content that can then be scanned quickly over different drives or even specific folders. 
