@@ -17,7 +17,7 @@ In the purpose of child pornography and human trafficking, similar evidence can 
 ## Chrome
 
 In Google Chrome, searches are traditionally stored under:
-- \Users\[user]\AppData\Local\Google\Chrome\User Data\Default\
+- \Users\\[user]\AppData\Local\Google\Chrome\User Data\Default\
 
 BrowsingHistoryView, however, parses all of the information for the user. 
 
@@ -36,9 +36,9 @@ However, the private search performed by Chrome, "how to avoid pizza", is nowher
 ## Edge/IE
 
 Windows stores a lot more information about Microsoft Edge/Internet Explorer:
-- \Users\[user]\AppData\Local\Microsof\Windows\INetCookies\
-- \Users\[user]\AppData\Local\Microsoft\Windows\WebCache\
-- \Users\[user]\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\
+- \Users\\[user]\AppData\Local\Microsof\Windows\INetCookies\
+- \Users\\[user]\AppData\Local\Microsoft\Windows\WebCache\
+- \Users\\[user]\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\
 
 Despite data about Edge/IE being stored in more locations than other browsers, BrowsingHistoryView does an excellent job at collecting the information stored in those locations to find web search data. 
 
@@ -51,7 +51,7 @@ There were no "Visit Types" available for Edge/IE in BrowsingHistoryView, nor di
 ## Firefox
 
 Firefox stores browsing history information under:
-- \Users\[user]\AppData\Roaming\Mozilla\Firefox\Profiles\
+- \Users\\[user]\AppData\Roaming\Mozilla\Firefox\Profiles\
 
 This information is well parsed out also by BrowsingHistoryView.
 
