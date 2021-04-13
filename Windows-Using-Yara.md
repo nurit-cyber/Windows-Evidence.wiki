@@ -37,7 +37,7 @@ Above, only the condition portion of YARA was used. Not only that, but YARA can 
 
 YARA needs the imported module "hash" to complete this condition and run the "hash.md5" command. YARA does hold the capability to hash specific portions of the file, but, for child pornography and human trafficking cases, the main hashes wanted are the entire file. 
 
-To do this, enter "(0, filesize)" after "hash.md5" so that YARA will hash the file from point "0" to the entire "filesize". 
+To do this, enter `(0, filesize)` after `hash.md5` so that YARA will hash the file from point "0" to the entire "filesize". 
 
 > Remember to save the YARA rules as "[rule].yar"
 
@@ -54,7 +54,7 @@ To run the YARA rule, enter the following command in Command Prompt or Powershel
 
     > [YARA Executable File Path]\yara.exe -r [YARA Rule File Path]\[YARA Rule] [Target Directory to Search]
 
-> -r: recursive search through target directory
+> `-r`: recursive search through target directory
 
 For example:
 
@@ -62,7 +62,7 @@ For example:
 
 This command searched the entire `C:\` directory recursively using rule2.yar.
 
-To send the output to a file for later analysis, add "> [file name]" at the end of the command. For example:
+To send the output to a file for later analysis, add `> [file name]` at the end of the command. For example:
 
     > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\ > output.txt
 
