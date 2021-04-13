@@ -24,7 +24,7 @@ Under "condition" in YARA, different conditions can be placed beyond string matc
 
 ![image](https://user-images.githubusercontent.com/54545478/113459716-4dade280-93e4-11eb-9906-aef73ade37ab.png)
 
-Above, only the condition portion of YARA was used. Not only that, but YARA is able to compare every hash on the system to the specified hash to find a match. 
+Above, only the condition portion of YARA was used. Not only that, but YARA can compare every hash on the system to the specified hash to find a match. 
 
     import "hash"
     import "pe"
@@ -35,7 +35,7 @@ Above, only the condition portion of YARA was used. Not only that, but YARA is a
              hash.md5(0,filesize) == "[hash]"
     }
 
-YARA needs the imported module "hash" to complete this condition and run the "hash.md5" command. YARA does hold the capability to hash specific portions of the file, but in the purpose of child pornography and human trafficking cases, the main hashes wanted are the entire file. 
+YARA needs the imported module "hash" to complete this condition and run the "hash.md5" command. YARA does hold the capability to hash specific portions of the file, but, for child pornography and human trafficking cases, the main hashes wanted are the entire file. 
 
 To do this, enter "(0, filesize)" after "hash.md5" so that YARA will hash the file from point "0" to the entire "filesize". 
 
@@ -50,7 +50,7 @@ There are also other useful YARA rules listed in the Code section of this reposi
 
 # YARA Command Format
 
-In order to run the YARA rule, enter the following command in Command Prompt or Powershell. 
+To run the YARA rule, enter the following command in Command Prompt or Powershell. 
 
     > [YARA Executable File Path]\yara.exe -r [YARA Rule File Path]\[YARA Rule] [Target Directory to Search]
 
@@ -60,7 +60,7 @@ For example:
 
     > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\
 
-This command searched the entire C:\ directory recursively using rule2.yar.
+This command searched the entire `C:\` directory recursively using rule2.yar.
 
 To send the output to a file for later analysis, add "> [file name]" at the end of the command. For example:
 
@@ -70,7 +70,7 @@ Above, the result of the YARA rule search will be put into "output.txt", which w
 
 BE CAREFUL! If output.txt already exists, the content inside of output.txt will be overwritten with the new results. 
 
-To append to the existing output.txt, add ">>" instead of ">". For example:
+To append to the existing output.txt, add `>>` instead of `>`. For example:
 
     > E:\yara-v4.0.5-1554-win64\yara64.exe -r E:\yara-v4.0.5-1554-win64\rule2.yar C:\ >> output.txt
 
