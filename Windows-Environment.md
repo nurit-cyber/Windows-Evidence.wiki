@@ -5,7 +5,7 @@
 - [Thumbcache Viewer by Eric Kutcher](https://thumbcacheviewer.github.io/)
 - [PECmd version 1.4.0.0 by Eric Zimmerman](https://github.com/EricZimmerman/PECmd)
 - [RBCmd version 0.5.0.0 by Eric Zimmerman](https://github.com/EricZimmerman/RBCmd)
-- [yara v4.0.5-1554-win64 by VirusTotal](https://virustotal.github.io/yara/)
+- [yara v4.0.5-1554-win64 by Victor Alvarez](https://virustotal.github.io/yara/)
 
 ## USB Device Forensics
 
